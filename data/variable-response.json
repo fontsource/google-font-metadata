@@ -747,6 +747,14 @@
     }
   },
   {
+    "family": "Castoro",
+    "id": "castoro",
+    "axes": {
+      "ital": {"default": "0", "min": "0", "max": "1", "step": "1"},
+      "wght": {"default": "400", "min": "400", "max": "700", "step": "1"}
+    }
+  },
+  {
     "family": "Catamaran",
     "id": "catamaran",
     "axes": {
@@ -818,6 +826,14 @@
     "id": "cinzel",
     "axes": {
       "wght": {"default": "400", "min": "400", "max": "900", "step": "1"}
+    }
+  },
+  {
+    "family": "Clarity City",
+    "id": "clarity-city",
+    "axes": {
+      "ital": {"default": "0", "min": "0", "max": "1", "step": "1"},
+      "wght": {"default": "400", "min": "100", "max": "900", "step": "1"}
     }
   },
   {
@@ -1411,11 +1427,10 @@
     "family": "Google Sans Flex",
     "id": "google-sans-flex",
     "axes": {
-      "opsz": {"default": "18", "min": "6", "max": "144", "step": "0.1"},
+      "opsz": {"default": "18", "min": "1", "max": "144", "step": "0.1"},
       "slnt": {"default": "0", "min": "-10", "max": "0", "step": "1"},
       "wdth": {"default": "100", "min": "25", "max": "151", "step": "0.1"},
       "wght": {"default": "400", "min": "1", "max": "1000", "step": "1"},
-      "GRAD": {"default": "0", "min": "0", "max": "100", "step": "1"},
       "ROND": {"default": "0", "min": "0", "max": "100", "step": "1"}
     }
   },
@@ -1689,7 +1704,9 @@
     "family": "Kode Mono",
     "id": "kode-mono",
     "axes": {
-      "wght": {"default": "400", "min": "400", "max": "700", "step": "1"}
+      "wdth": {"default": "100", "min": "75", "max": "125", "step": "0.1"},
+      "wght": {"default": "400", "min": "400", "max": "700", "step": "1"},
+      "ROND": {"default": "0", "min": "0", "max": "100", "step": "1"}
     }
   },
   {
@@ -1697,6 +1714,13 @@
     "id": "kreon",
     "axes": {
       "wght": {"default": "400", "min": "300", "max": "700", "step": "1"}
+    }
+  },
+  {
+    "family": "Kripa",
+    "id": "kripa",
+    "axes": {
+      "wght": {"default": "400", "min": "100", "max": "900", "step": "1"}
     }
   },
   {
@@ -1811,6 +1835,14 @@
   {
     "family": "Libre Bodoni",
     "id": "libre-bodoni",
+    "axes": {
+      "ital": {"default": "0", "min": "0", "max": "1", "step": "1"},
+      "wght": {"default": "400", "min": "400", "max": "700", "step": "1"}
+    }
+  },
+  {
+    "family": "Libre Caslon Condensed",
+    "id": "libre-caslon-condensed",
     "axes": {
       "ital": {"default": "0", "min": "0", "max": "1", "step": "1"},
       "wght": {"default": "400", "min": "400", "max": "700", "step": "1"}
@@ -4092,6 +4124,30 @@
     }
   },
   {
+    "family": "Tiny5",
+    "id": "tiny5",
+    "axes": {
+      "ital": {"default": "0", "min": "0", "max": "1", "step": "1"},
+      "wdth": {"default": "100", "min": "50", "max": "200", "step": "0.1"},
+      "wght": {"default": "400", "min": "100", "max": "900", "step": "1"},
+      "BLED": {"default": "0", "min": "0", "max": "100", "step": "1"},
+      "JITT": {"default": "0", "min": "0", "max": "100", "step": "1"},
+      "ROND": {"default": "0", "min": "0", "max": "100", "step": "1"}
+    }
+  },
+  {
+    "family": "Tiny5 Duo",
+    "id": "tiny5-duo",
+    "axes": {
+      "ital": {"default": "0", "min": "0", "max": "1", "step": "1"},
+      "wdth": {"default": "100", "min": "50", "max": "200", "step": "0.1"},
+      "wght": {"default": "400", "min": "100", "max": "900", "step": "1"},
+      "BLED": {"default": "0", "min": "0", "max": "100", "step": "1"},
+      "JITT": {"default": "0", "min": "0", "max": "100", "step": "1"},
+      "ROND": {"default": "0", "min": "0", "max": "100", "step": "1"}
+    }
+  },
+  {
     "family": "Tourney",
     "id": "tourney",
     "axes": {
@@ -4257,6 +4313,14 @@
     "axes": {
       "BLED": {"default": "0", "min": "0", "max": "100", "step": "1"},
       "SCAN": {"default": "0", "min": "-53", "max": "100", "step": "1"}
+    }
+  },
+  {
+    "family": "Xmind",
+    "id": "xmind",
+    "axes": {
+      "ital": {"default": "0", "min": "0", "max": "1", "step": "1"},
+      "wght": {"default": "400", "min": "100", "max": "900", "step": "1"}
     }
   },
   {

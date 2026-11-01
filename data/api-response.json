@@ -232,8 +232,8 @@
     "family": "Akshar",
     "variants": ["300", "regular", "500", "600", "700"],
     "subsets": ["devanagari", "latin", "latin-ext"],
-    "version": "v19",
-    "lastModified": "2026-09-29",
+    "version": "v20",
+    "lastModified": "2026-10-01",
     "category": "sans-serif"
   },
   {
@@ -2837,24 +2837,24 @@
     "family": "Bpmf Huninn",
     "variants": ["regular"],
     "subsets": ["chinese-traditional", "latin", "latin-ext"],
-    "version": "v6",
-    "lastModified": "2026-03-11",
+    "version": "v7",
+    "lastModified": "2026-10-01",
     "category": "sans-serif"
   },
   {
     "family": "Bpmf Iansui",
     "variants": ["regular"],
     "subsets": ["chinese-traditional", "latin", "latin-ext"],
-    "version": "v6",
-    "lastModified": "2026-03-11",
+    "version": "v7",
+    "lastModified": "2026-10-01",
     "category": "handwriting"
   },
   {
     "family": "Bpmf Zihi Kai Std",
     "variants": ["regular"],
     "subsets": ["chinese-traditional", "latin", "latin-ext"],
-    "version": "v6",
-    "lastModified": "2026-03-11",
+    "version": "v7",
+    "lastModified": "2026-10-01",
     "category": "sans-serif"
   },
   {
@@ -3092,8 +3092,8 @@
       "latin-ext",
       "vietnamese"
     ],
-    "version": "v15",
-    "lastModified": "2026-03-11",
+    "version": "v16",
+    "lastModified": "2026-10-01",
     "category": "serif"
   },
   {
@@ -3371,18 +3371,27 @@
   },
   {
     "family": "Castoro",
-    "variants": ["regular", "italic"],
+    "variants": [
+      "regular",
+      "500",
+      "600",
+      "700",
+      "italic",
+      "500italic",
+      "600italic",
+      "700italic"
+    ],
     "subsets": ["latin", "latin-ext"],
-    "version": "v20",
-    "lastModified": "2025-09-16",
+    "version": "v23",
+    "lastModified": "2026-10-27",
     "category": "serif"
   },
   {
     "family": "Castoro Titling",
     "variants": ["regular"],
     "subsets": ["latin", "latin-ext"],
-    "version": "v10",
-    "lastModified": "2025-09-10",
+    "version": "v13",
+    "lastModified": "2026-10-27",
     "category": "display"
   },
   {
@@ -3642,8 +3651,8 @@
       "latin-ext",
       "vietnamese"
     ],
-    "version": "v4",
-    "lastModified": "2026-03-11",
+    "version": "v5",
+    "lastModified": "2026-10-01",
     "category": "sans-serif"
   },
   {
@@ -3677,8 +3686,8 @@
       "symbols2",
       "vietnamese"
     ],
-    "version": "v6",
-    "lastModified": "2026-07-23",
+    "version": "v7",
+    "lastModified": "2026-10-01",
     "category": "sans-serif"
   },
   {
@@ -3779,8 +3788,8 @@
       "latin-ext",
       "vietnamese"
     ],
-    "version": "v16",
-    "lastModified": "2026-03-11",
+    "version": "v17",
+    "lastModified": "2026-10-01",
     "category": "sans-serif"
   },
   {
@@ -3838,8 +3847,8 @@
       "900italic"
     ],
     "subsets": ["latin", "latin-ext"],
-    "version": "v2",
-    "lastModified": "2026-09-29",
+    "version": "v3",
+    "lastModified": "2026-10-01",
     "category": "sans-serif"
   },
   {
@@ -4689,8 +4698,8 @@
     "family": "DotGothic16",
     "variants": ["regular"],
     "subsets": ["cyrillic", "japanese", "latin", "latin-ext"],
-    "version": "v21",
-    "lastModified": "2025-09-11",
+    "version": "v22",
+    "lastModified": "2026-10-01",
     "category": "sans-serif"
   },
   {
@@ -6621,6 +6630,7 @@
       "700italic"
     ],
     "subsets": [
+      "arabic",
       "armenian",
       "bengali",
       "canadian-aboriginal",
@@ -6634,6 +6644,7 @@
       "gujarati",
       "gurmukhi",
       "hebrew",
+      "kannada",
       "khmer",
       "lao",
       "latin",
@@ -6647,8 +6658,8 @@
       "thai",
       "vietnamese"
     ],
-    "version": "v70",
-    "lastModified": "2026-07-23",
+    "version": "v76",
+    "lastModified": "2026-10-29",
     "category": "sans-serif"
   },
   {
@@ -6680,8 +6691,8 @@
       "syriac",
       "vietnamese"
     ],
-    "version": "v21",
-    "lastModified": "2026-09-29",
+    "version": "v22",
+    "lastModified": "2026-10-01",
     "category": "monospace"
   },
   {
@@ -6709,8 +6720,8 @@
       "tifinagh",
       "vietnamese"
     ],
-    "version": "v22",
-    "lastModified": "2026-07-30",
+    "version": "v26",
+    "lastModified": "2026-10-20",
     "category": "sans-serif"
   },
   {
@@ -7085,8 +7096,8 @@
       "latin-ext",
       "vietnamese"
     ],
-    "version": "v22",
-    "lastModified": "2025-09-16",
+    "version": "v23",
+    "lastModified": "2026-10-08",
     "category": "display"
   },
   {
@@ -7170,16 +7181,16 @@
     "family": "Hedvig Letters Sans",
     "variants": ["regular"],
     "subsets": ["latin", "latin-ext", "math", "symbols"],
-    "version": "v4",
-    "lastModified": "2026-09-29",
+    "version": "v5",
+    "lastModified": "2026-10-01",
     "category": "sans-serif"
   },
   {
     "family": "Hedvig Letters Serif",
     "variants": ["regular"],
     "subsets": ["latin", "latin-ext", "math", "symbols"],
-    "version": "v6",
-    "lastModified": "2026-09-29",
+    "version": "v7",
+    "lastModified": "2026-10-01",
     "category": "serif"
   },
   {
@@ -7402,8 +7413,8 @@
       "latin-ext",
       "vietnamese"
     ],
-    "version": "v8",
-    "lastModified": "2026-03-11",
+    "version": "v9",
+    "lastModified": "2026-10-01",
     "category": "sans-serif"
   },
   {
@@ -7518,8 +7529,8 @@
     "family": "IBM Plex Sans JP",
     "variants": ["100", "200", "300", "regular", "500", "600", "700"],
     "subsets": ["cyrillic", "japanese", "latin", "latin-ext"],
-    "version": "v7",
-    "lastModified": "2025-09-10",
+    "version": "v8",
+    "lastModified": "2026-10-01",
     "category": "sans-serif"
   },
   {
@@ -7653,8 +7664,8 @@
     "family": "Iansui",
     "variants": ["regular"],
     "subsets": ["chinese-traditional", "latin", "latin-ext", "symbols2"],
-    "version": "v13",
-    "lastModified": "2026-03-11",
+    "version": "v14",
+    "lastModified": "2026-10-01",
     "category": "handwriting"
   },
   {
@@ -8017,8 +8028,8 @@
     "family": "Isometra",
     "variants": ["regular"],
     "subsets": ["latin", "latin-ext"],
-    "version": "v2",
-    "lastModified": "2026-09-29",
+    "version": "v3",
+    "lastModified": "2026-10-01",
     "category": "serif"
   },
   {
@@ -8499,32 +8510,32 @@
     "family": "Kaisei Decol",
     "variants": ["regular", "500", "700"],
     "subsets": ["cyrillic", "japanese", "latin", "latin-ext"],
-    "version": "v11",
-    "lastModified": "2025-09-16",
+    "version": "v12",
+    "lastModified": "2026-10-01",
     "category": "serif"
   },
   {
     "family": "Kaisei HarunoUmi",
     "variants": ["regular", "500", "700"],
     "subsets": ["cyrillic", "japanese", "latin", "latin-ext"],
-    "version": "v11",
-    "lastModified": "2025-09-16",
+    "version": "v12",
+    "lastModified": "2026-10-01",
     "category": "serif"
   },
   {
     "family": "Kaisei Opti",
     "variants": ["regular", "500", "700"],
     "subsets": ["cyrillic", "japanese", "latin", "latin-ext"],
-    "version": "v11",
-    "lastModified": "2025-09-11",
+    "version": "v12",
+    "lastModified": "2026-10-01",
     "category": "serif"
   },
   {
     "family": "Kaisei Tokumin",
     "variants": ["regular", "500", "700", "800"],
     "subsets": ["cyrillic", "japanese", "latin", "latin-ext"],
-    "version": "v11",
-    "lastModified": "2025-09-05",
+    "version": "v12",
+    "lastModified": "2026-10-01",
     "category": "serif"
   },
   {
@@ -8812,16 +8823,16 @@
     "family": "Kiwi Maru",
     "variants": ["300", "regular", "500"],
     "subsets": ["cyrillic", "japanese", "latin", "latin-ext"],
-    "version": "v20",
-    "lastModified": "2025-09-11",
+    "version": "v21",
+    "lastModified": "2026-10-01",
     "category": "serif"
   },
   {
     "family": "Klee One",
     "variants": ["regular", "600"],
     "subsets": ["cyrillic", "greek-ext", "japanese", "latin", "latin-ext"],
-    "version": "v13",
-    "lastModified": "2025-09-08",
+    "version": "v14",
+    "lastModified": "2026-10-01",
     "category": "handwriting"
   },
   {
@@ -8878,8 +8889,8 @@
     "family": "Kode Mono",
     "variants": ["regular", "500", "600", "700"],
     "subsets": ["latin", "latin-ext"],
-    "version": "v4",
-    "lastModified": "2025-09-10",
+    "version": "v5",
+    "lastModified": "2026-10-27",
     "category": "monospace"
   },
   {
@@ -8968,8 +8979,8 @@
       "900"
     ],
     "subsets": ["devanagari", "latin", "latin-ext", "vietnamese"],
-    "version": "v2",
-    "lastModified": "2026-09-29",
+    "version": "v3",
+    "lastModified": "2026-10-01",
     "category": "sans-serif"
   },
   {
@@ -9095,8 +9106,8 @@
     "family": "LINE Seed JP",
     "variants": ["100", "regular", "700", "800"],
     "subsets": ["cyrillic", "greek-ext", "japanese", "latin", "latin-ext"],
-    "version": "v5",
-    "lastModified": "2026-08-25",
+    "version": "v6",
+    "lastModified": "2026-10-01",
     "category": "sans-serif"
   },
   {
@@ -9112,8 +9123,8 @@
       "symbols2",
       "vietnamese"
     ],
-    "version": "v3",
-    "lastModified": "2026-03-11",
+    "version": "v4",
+    "lastModified": "2026-10-01",
     "category": "sans-serif"
   },
   {
@@ -9130,8 +9141,8 @@
       "lisu",
       "vietnamese"
     ],
-    "version": "v10",
-    "lastModified": "2026-03-11",
+    "version": "v11",
+    "lastModified": "2026-10-01",
     "category": "monospace"
   },
   {
@@ -9148,8 +9159,8 @@
       "lisu",
       "vietnamese"
     ],
-    "version": "v10",
-    "lastModified": "2026-03-11",
+    "version": "v11",
+    "lastModified": "2026-10-01",
     "category": "handwriting"
   },
   {
@@ -9664,8 +9675,8 @@
       "700italic"
     ],
     "subsets": ["latin", "latin-ext"],
-    "version": "v2",
-    "lastModified": "2026-09-29",
+    "version": "v3",
+    "lastModified": "2026-10-01",
     "category": "serif"
   },
   {
@@ -9804,8 +9815,8 @@
       "900"
     ],
     "subsets": ["latin"],
-    "version": "v10",
-    "lastModified": "2025-09-17",
+    "version": "v12",
+    "lastModified": "2026-10-27",
     "category": "display"
   },
   {
@@ -10107,16 +10118,16 @@
       "900"
     ],
     "subsets": ["japanese", "latin", "latin-ext", "vietnamese"],
-    "version": "v16",
-    "lastModified": "2026-05-13",
+    "version": "v17",
+    "lastModified": "2026-10-01",
     "category": "sans-serif"
   },
   {
     "family": "M PLUS 1 Code",
     "variants": ["100", "200", "300", "regular", "500", "600", "700"],
     "subsets": ["japanese", "latin", "latin-ext", "vietnamese"],
-    "version": "v17",
-    "lastModified": "2026-05-13",
+    "version": "v18",
+    "lastModified": "2026-10-01",
     "category": "monospace"
   },
   {
@@ -10151,8 +10162,8 @@
       "900"
     ],
     "subsets": ["japanese", "latin", "latin-ext", "vietnamese"],
-    "version": "v16",
-    "lastModified": "2026-05-13",
+    "version": "v17",
+    "lastModified": "2026-10-01",
     "category": "sans-serif"
   },
   {
@@ -10195,8 +10206,8 @@
       "900"
     ],
     "subsets": ["japanese", "latin", "latin-ext", "symbols2", "vietnamese"],
-    "version": "v1",
-    "lastModified": "2026-05-13",
+    "version": "v2",
+    "lastModified": "2026-10-01",
     "category": "sans-serif"
   },
   {
@@ -10343,8 +10354,8 @@
       "latin-ext",
       "vietnamese"
     ],
-    "version": "v20",
-    "lastModified": "2025-09-05",
+    "version": "v23",
+    "lastModified": "2026-10-27",
     "category": "sans-serif"
   },
   {
@@ -10516,8 +10527,8 @@
     "family": "Material Symbols",
     "variants": ["100", "200", "300", "regular", "500", "600", "700"],
     "subsets": ["latin"],
-    "version": "v101",
-    "lastModified": "2026-09-22",
+    "version": "v109",
+    "lastModified": "2026-10-27",
     "category": "monospace"
   },
   {
@@ -11395,8 +11406,8 @@
     "family": "Namdhinggo",
     "variants": ["regular", "500", "600", "700", "800"],
     "subsets": ["latin", "latin-ext", "limbu"],
-    "version": "v2",
-    "lastModified": "2025-05-30",
+    "version": "v3",
+    "lastModified": "2026-10-27",
     "category": "serif"
   },
   {
@@ -11675,8 +11686,8 @@
     "family": "Noto Color Emoji",
     "variants": ["regular"],
     "subsets": ["emoji"],
-    "version": "v47",
-    "lastModified": "2026-09-16",
+    "version": "v50",
+    "lastModified": "2026-10-29",
     "category": "sans-serif"
   },
   {
@@ -11709,8 +11720,8 @@
     "family": "Noto Music",
     "variants": ["regular"],
     "subsets": ["latin", "latin-ext", "music"],
-    "version": "v21",
-    "lastModified": "2025-09-05",
+    "version": "v22",
+    "lastModified": "2026-10-28",
     "category": "sans-serif"
   },
   {
@@ -12073,8 +12084,8 @@
       "900"
     ],
     "subsets": ["devanagari", "latin", "latin-ext"],
-    "version": "v30",
-    "lastModified": "2025-09-05",
+    "version": "v33",
+    "lastModified": "2026-10-27",
     "category": "sans-serif"
   },
   {
@@ -12184,8 +12195,8 @@
       "math",
       "symbols"
     ],
-    "version": "v48",
-    "lastModified": "2025-09-05",
+    "version": "v49",
+    "lastModified": "2026-10-27",
     "category": "sans-serif"
   },
   {
@@ -12283,8 +12294,8 @@
       "latin-ext",
       "vietnamese"
     ],
-    "version": "v35",
-    "lastModified": "2026-01-07",
+    "version": "v36",
+    "lastModified": "2026-10-01",
     "category": "sans-serif"
   },
   {
@@ -12375,8 +12386,8 @@
       "900"
     ],
     "subsets": ["cyrillic", "japanese", "latin", "latin-ext", "vietnamese"],
-    "version": "v56",
-    "lastModified": "2026-01-07",
+    "version": "v57",
+    "lastModified": "2026-10-01",
     "category": "sans-serif"
   },
   {
@@ -12401,8 +12412,8 @@
       "900"
     ],
     "subsets": ["cyrillic", "korean", "latin", "latin-ext", "vietnamese"],
-    "version": "v39",
-    "lastModified": "2026-01-07",
+    "version": "v40",
+    "lastModified": "2026-10-01",
     "category": "sans-serif"
   },
   {
@@ -13049,8 +13060,8 @@
       "latin-ext",
       "vietnamese"
     ],
-    "version": "v40",
-    "lastModified": "2026-01-07",
+    "version": "v41",
+    "lastModified": "2026-10-01",
     "category": "sans-serif"
   },
   {
@@ -13274,8 +13285,8 @@
       "latin-ext",
       "vietnamese"
     ],
-    "version": "v39",
-    "lastModified": "2026-01-07",
+    "version": "v40",
+    "lastModified": "2026-10-01",
     "category": "sans-serif"
   },
   {
@@ -13693,8 +13704,8 @@
       "900"
     ],
     "subsets": ["georgian", "latin", "latin-ext"],
-    "version": "v29",
-    "lastModified": "2025-09-10",
+    "version": "v30",
+    "lastModified": "2026-10-27",
     "category": "serif"
   },
   {
@@ -13751,8 +13762,8 @@
       "latin-ext",
       "vietnamese"
     ],
-    "version": "v12",
-    "lastModified": "2026-01-07",
+    "version": "v13",
+    "lastModified": "2026-10-01",
     "category": "serif"
   },
   {
@@ -13785,16 +13796,16 @@
     "family": "Noto Serif JP",
     "variants": ["200", "300", "regular", "500", "600", "700", "800", "900"],
     "subsets": ["cyrillic", "japanese", "latin", "latin-ext", "vietnamese"],
-    "version": "v33",
-    "lastModified": "2026-01-07",
+    "version": "v34",
+    "lastModified": "2026-10-01",
     "category": "serif"
   },
   {
     "family": "Noto Serif KR",
     "variants": ["200", "300", "regular", "500", "600", "700", "800", "900"],
     "subsets": ["cyrillic", "korean", "latin", "latin-ext", "vietnamese"],
-    "version": "v31",
-    "lastModified": "2026-01-07",
+    "version": "v32",
+    "lastModified": "2026-10-01",
     "category": "serif"
   },
   {
@@ -13953,8 +13964,8 @@
       "latin-ext",
       "vietnamese"
     ],
-    "version": "v35",
-    "lastModified": "2026-01-07",
+    "version": "v36",
+    "lastModified": "2026-10-01",
     "category": "serif"
   },
   {
@@ -13985,8 +13996,8 @@
       "latin-ext",
       "vietnamese"
     ],
-    "version": "v36",
-    "lastModified": "2026-03-11",
+    "version": "v37",
+    "lastModified": "2026-10-01",
     "category": "serif"
   },
   {
@@ -14090,8 +14101,8 @@
     "family": "Noto Serif Toto",
     "variants": ["regular", "500", "600", "700"],
     "subsets": ["latin", "latin-ext", "toto"],
-    "version": "v9",
-    "lastModified": "2026-09-29",
+    "version": "v10",
+    "lastModified": "2026-10-01",
     "category": "serif"
   },
   {
@@ -16657,8 +16668,8 @@
     "family": "Rampart One",
     "variants": ["regular"],
     "subsets": ["cyrillic", "japanese", "latin", "latin-ext"],
-    "version": "v13",
-    "lastModified": "2025-09-05",
+    "version": "v14",
+    "lastModified": "2026-10-01",
     "category": "display"
   },
   {
@@ -16708,8 +16719,8 @@
       "700italic"
     ],
     "subsets": ["gujarati", "latin", "latin-ext", "vietnamese"],
-    "version": "v27",
-    "lastModified": "2025-09-05",
+    "version": "v28",
+    "lastModified": "2026-10-01",
     "category": "serif"
   },
   {
@@ -16830,6 +16841,62 @@
     "category": "display"
   },
   {
+    "family": "Redaction",
+    "variants": ["regular", "italic", "700"],
+    "subsets": ["latin", "latin-ext"],
+    "version": "v1",
+    "lastModified": "2026-10-28",
+    "category": "serif"
+  },
+  {
+    "family": "Redaction 10",
+    "variants": ["regular", "italic", "700"],
+    "subsets": ["latin", "latin-ext"],
+    "version": "v1",
+    "lastModified": "2026-10-28",
+    "category": "serif"
+  },
+  {
+    "family": "Redaction 100",
+    "variants": ["regular", "italic", "700"],
+    "subsets": ["latin", "latin-ext"],
+    "version": "v1",
+    "lastModified": "2026-10-28",
+    "category": "display"
+  },
+  {
+    "family": "Redaction 20",
+    "variants": ["regular", "italic", "700"],
+    "subsets": ["latin", "latin-ext"],
+    "version": "v1",
+    "lastModified": "2026-10-28",
+    "category": "serif"
+  },
+  {
+    "family": "Redaction 35",
+    "variants": ["regular", "italic", "700"],
+    "subsets": ["latin", "latin-ext"],
+    "version": "v1",
+    "lastModified": "2026-10-28",
+    "category": "display"
+  },
+  {
+    "family": "Redaction 50",
+    "variants": ["regular", "italic", "700"],
+    "subsets": ["latin", "latin-ext"],
+    "version": "v1",
+    "lastModified": "2026-10-28",
+    "category": "display"
+  },
+  {
+    "family": "Redaction 70",
+    "variants": ["regular", "italic", "700"],
+    "subsets": ["latin", "latin-ext"],
+    "version": "v1",
+    "lastModified": "2026-10-28",
+    "category": "display"
+  },
+  {
     "family": "Reddit Mono",
     "variants": ["200", "300", "regular", "500", "600", "700", "800", "900"],
     "subsets": ["latin", "latin-ext", "vietnamese"],
@@ -16914,8 +16981,8 @@
     "family": "Reggae One",
     "variants": ["regular"],
     "subsets": ["cyrillic", "japanese", "latin", "latin-ext"],
-    "version": "v19",
-    "lastModified": "2025-09-10",
+    "version": "v20",
+    "lastModified": "2026-10-01",
     "category": "display"
   },
   {
@@ -17191,8 +17258,8 @@
     "family": "RocknRoll One",
     "variants": ["regular"],
     "subsets": ["japanese", "latin", "latin-ext"],
-    "version": "v16",
-    "lastModified": "2025-09-10",
+    "version": "v17",
+    "lastModified": "2026-10-01",
     "category": "sans-serif"
   },
   {
@@ -18173,8 +18240,8 @@
       "800italic"
     ],
     "subsets": ["latin", "latin-ext", "vietnamese"],
-    "version": "v1",
-    "lastModified": "2026-08-25",
+    "version": "v2",
+    "lastModified": "2026-10-27",
     "category": "sans-serif"
   },
   {
@@ -18885,8 +18952,8 @@
       "latin-ext",
       "vietnamese"
     ],
-    "version": "v31",
-    "lastModified": "2025-09-08",
+    "version": "v32",
+    "lastModified": "2026-10-01",
     "category": "monospace"
   },
   {
@@ -18918,8 +18985,8 @@
       "latin-ext",
       "vietnamese"
     ],
-    "version": "v19",
-    "lastModified": "2025-09-05",
+    "version": "v20",
+    "lastModified": "2026-10-01",
     "category": "sans-serif"
   },
   {
@@ -18950,8 +19017,8 @@
       "latin-ext",
       "vietnamese"
     ],
-    "version": "v14",
-    "lastModified": "2025-09-11",
+    "version": "v15",
+    "lastModified": "2026-10-01",
     "category": "serif"
   },
   {
@@ -19207,8 +19274,8 @@
     "family": "Stick",
     "variants": ["regular"],
     "subsets": ["cyrillic", "japanese", "latin", "latin-ext"],
-    "version": "v20",
-    "lastModified": "2025-09-10",
+    "version": "v21",
+    "lastModified": "2026-10-01",
     "category": "sans-serif"
   },
   {
@@ -19725,11 +19792,75 @@
   },
   {
     "family": "Tiny5",
-    "variants": ["regular"],
-    "subsets": ["cyrillic", "cyrillic-ext", "greek", "latin", "latin-ext"],
-    "version": "v3",
-    "lastModified": "2025-05-30",
-    "category": "sans-serif"
+    "variants": [
+      "100",
+      "200",
+      "300",
+      "regular",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900",
+      "100italic",
+      "200italic",
+      "300italic",
+      "italic",
+      "500italic",
+      "600italic",
+      "700italic",
+      "800italic",
+      "900italic"
+    ],
+    "subsets": [
+      "armenian",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ],
+    "version": "v4",
+    "lastModified": "2026-10-28",
+    "category": "display"
+  },
+  {
+    "family": "Tiny5 Duo",
+    "variants": [
+      "100",
+      "200",
+      "300",
+      "regular",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900",
+      "100italic",
+      "200italic",
+      "300italic",
+      "italic",
+      "500italic",
+      "600italic",
+      "700italic",
+      "800italic",
+      "900italic"
+    ],
+    "subsets": [
+      "armenian",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ],
+    "version": "v1",
+    "lastModified": "2026-10-28",
+    "category": "display"
   },
   {
     "family": "Tiro Bangla",
@@ -19897,8 +20028,8 @@
     "family": "Train One",
     "variants": ["regular"],
     "subsets": ["cyrillic", "japanese", "latin", "latin-ext"],
-    "version": "v16",
-    "lastModified": "2025-09-05",
+    "version": "v17",
+    "lastModified": "2026-10-01",
     "category": "display"
   },
   {
@@ -20236,8 +20367,8 @@
     "family": "UoqMunThenKhung",
     "variants": ["regular"],
     "subsets": ["chinese-traditional", "cyrillic", "latin", "symbols2"],
-    "version": "v3",
-    "lastModified": "2026-03-11",
+    "version": "v4",
+    "lastModified": "2026-10-01",
     "category": "serif"
   },
   {
@@ -20545,8 +20676,8 @@
     "family": "WDXL Lubrifont JP N",
     "variants": ["regular"],
     "subsets": ["cyrillic", "japanese", "latin", "latin-ext", "symbols2"],
-    "version": "v2",
-    "lastModified": "2026-01-07",
+    "version": "v3",
+    "lastModified": "2026-10-01",
     "category": "sans-serif"
   },
   {
@@ -20559,8 +20690,8 @@
       "latin-ext",
       "symbols2"
     ],
-    "version": "v2",
-    "lastModified": "2026-01-07",
+    "version": "v3",
+    "lastModified": "2026-10-01",
     "category": "sans-serif"
   },
   {
@@ -20573,8 +20704,8 @@
       "latin-ext",
       "symbols2"
     ],
-    "version": "v6",
-    "lastModified": "2026-03-11",
+    "version": "v7",
+    "lastModified": "2026-10-01",
     "category": "sans-serif"
   },
   {
@@ -20639,8 +20770,8 @@
       "900"
     ],
     "subsets": ["latin"],
-    "version": "v19",
-    "lastModified": "2025-09-17",
+    "version": "v21",
+    "lastModified": "2026-10-27",
     "category": "display"
   },
   {
@@ -20821,6 +20952,33 @@
     "category": "monospace"
   },
   {
+    "family": "Xmind",
+    "variants": [
+      "100",
+      "200",
+      "300",
+      "regular",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900",
+      "100italic",
+      "200italic",
+      "300italic",
+      "italic",
+      "500italic",
+      "600italic",
+      "700italic",
+      "800italic",
+      "900italic"
+    ],
+    "subsets": ["cyrillic", "cyrillic-ext", "greek", "latin", "latin-ext"],
+    "version": "v1",
+    "lastModified": "2026-10-27",
+    "category": "sans-serif"
+  },
+  {
     "family": "Yaldevi",
     "variants": ["200", "300", "regular", "500", "600", "700"],
     "subsets": ["latin", "latin-ext", "sinhala"],
@@ -20928,8 +21086,8 @@
     "family": "Yomogi",
     "variants": ["regular"],
     "subsets": ["cyrillic", "japanese", "latin", "latin-ext", "vietnamese"],
-    "version": "v13",
-    "lastModified": "2025-09-16",
+    "version": "v27",
+    "lastModified": "2026-10-27",
     "category": "handwriting"
   },
   {
@@ -21098,40 +21256,40 @@
     "family": "Yuji Boku",
     "variants": ["regular"],
     "subsets": ["cyrillic", "japanese", "latin", "latin-ext"],
-    "version": "v8",
-    "lastModified": "2025-09-05",
+    "version": "v9",
+    "lastModified": "2026-10-01",
     "category": "serif"
   },
   {
     "family": "Yuji Hentaigana Akari",
     "variants": ["regular"],
     "subsets": ["japanese", "latin", "latin-ext"],
-    "version": "v14",
-    "lastModified": "2025-09-11",
+    "version": "v15",
+    "lastModified": "2026-10-01",
     "category": "handwriting"
   },
   {
     "family": "Yuji Hentaigana Akebono",
     "variants": ["regular"],
     "subsets": ["japanese", "latin", "latin-ext"],
-    "version": "v15",
-    "lastModified": "2025-09-16",
+    "version": "v16",
+    "lastModified": "2026-10-01",
     "category": "handwriting"
   },
   {
     "family": "Yuji Mai",
     "variants": ["regular"],
     "subsets": ["cyrillic", "japanese", "latin", "latin-ext"],
-    "version": "v8",
-    "lastModified": "2025-09-16",
+    "version": "v9",
+    "lastModified": "2026-10-01",
     "category": "serif"
   },
   {
     "family": "Yuji Syuku",
     "variants": ["regular"],
     "subsets": ["cyrillic", "japanese", "latin", "latin-ext"],
-    "version": "v8",
-    "lastModified": "2025-09-16",
+    "version": "v9",
+    "lastModified": "2026-10-01",
     "category": "serif"
   },
   {
@@ -21278,16 +21436,16 @@
     "family": "Zen Antique",
     "variants": ["regular"],
     "subsets": ["cyrillic", "greek", "japanese", "latin", "latin-ext"],
-    "version": "v14",
-    "lastModified": "2025-09-08",
+    "version": "v15",
+    "lastModified": "2026-10-01",
     "category": "serif"
   },
   {
     "family": "Zen Antique Soft",
     "variants": ["regular"],
     "subsets": ["cyrillic", "greek", "japanese", "latin", "latin-ext"],
-    "version": "v14",
-    "lastModified": "2025-09-10",
+    "version": "v15",
+    "lastModified": "2026-10-01",
     "category": "serif"
   },
   {
@@ -21302,24 +21460,24 @@
     "family": "Zen Kaku Gothic Antique",
     "variants": ["300", "regular", "500", "700", "900"],
     "subsets": ["cyrillic", "japanese", "latin", "latin-ext"],
-    "version": "v18",
-    "lastModified": "2025-09-05",
+    "version": "v19",
+    "lastModified": "2026-10-01",
     "category": "sans-serif"
   },
   {
     "family": "Zen Kaku Gothic New",
     "variants": ["300", "regular", "500", "700", "900"],
     "subsets": ["cyrillic", "japanese", "latin", "latin-ext"],
-    "version": "v18",
-    "lastModified": "2025-09-16",
+    "version": "v19",
+    "lastModified": "2026-10-01",
     "category": "sans-serif"
   },
   {
     "family": "Zen Kurenaido",
     "variants": ["regular"],
     "subsets": ["cyrillic", "greek", "japanese", "latin", "latin-ext"],
-    "version": "v19",
-    "lastModified": "2025-09-10",
+    "version": "v20",
+    "lastModified": "2026-10-01",
     "category": "sans-serif"
   },
   {
@@ -21334,16 +21492,16 @@
     "family": "Zen Maru Gothic",
     "variants": ["300", "regular", "500", "700", "900"],
     "subsets": ["cyrillic", "greek", "japanese", "latin", "latin-ext"],
-    "version": "v19",
-    "lastModified": "2025-06-25",
+    "version": "v20",
+    "lastModified": "2026-10-01",
     "category": "sans-serif"
   },
   {
     "family": "Zen Old Mincho",
     "variants": ["regular", "500", "600", "700", "900"],
     "subsets": ["cyrillic", "greek", "japanese", "latin", "latin-ext"],
-    "version": "v13",
-    "lastModified": "2025-09-02",
+    "version": "v14",
+    "lastModified": "2026-10-01",
     "category": "serif"
   },
   {
